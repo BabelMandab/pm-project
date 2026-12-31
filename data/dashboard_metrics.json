@@ -1,0 +1,133 @@
+{
+  "evidence_type": "synthetic_portfolio_simulation",
+  "generated_from": "data/experiment_users.csv",
+  "definition": "Activated within 7 days: project created, teammate invited, and shared action completed.",
+  "variants": {
+    "control": {
+      "signups": 1200,
+      "email_verified": 1014,
+      "first_project_created": 929,
+      "teammate_invited": 659,
+      "activated_7d": 414,
+      "activation_rate": 0.345,
+      "retained_d14": 409,
+      "retention_rate": 0.3408333333333333,
+      "median_time_to_value_hours": 65.44999999999999,
+      "support_contact_rate": 0.17333333333333334
+    },
+    "treatment": {
+      "signups": 1200,
+      "email_verified": 1010,
+      "first_project_created": 904,
+      "teammate_invited": 677,
+      "activated_7d": 464,
+      "activation_rate": 0.38666666666666666,
+      "retained_d14": 472,
+      "retention_rate": 0.3933333333333333,
+      "median_time_to_value_hours": 63.400000000000006,
+      "support_contact_rate": 0.1375
+    }
+  },
+  "experiment": {
+    "control_rate": 0.345,
+    "treatment_rate": 0.38666666666666666,
+    "absolute_uplift": 0.041666666666666685,
+    "relative_uplift": 0.12077294685990345,
+    "z_score": 2.118951620141072,
+    "p_value": 0.03409455260271305,
+    "ci95_low": 0.0031616632880772377,
+    "ci95_high": 0.08017167004525613,
+    "significant_at_005": true
+  },
+  "funnel": [
+    {
+      "step": "Email verified",
+      "control": 1014,
+      "treatment": 1010,
+      "control_rate": 0.845,
+      "treatment_rate": 0.8416666666666667
+    },
+    {
+      "step": "First project created",
+      "control": 929,
+      "treatment": 904,
+      "control_rate": 0.7741666666666667,
+      "treatment_rate": 0.7533333333333333
+    },
+    {
+      "step": "Teammate invited",
+      "control": 659,
+      "treatment": 677,
+      "control_rate": 0.5491666666666667,
+      "treatment_rate": 0.5641666666666667
+    },
+    {
+      "step": "First shared workflow",
+      "control": 414,
+      "treatment": 464,
+      "control_rate": 0.345,
+      "treatment_rate": 0.38666666666666666
+    }
+  ],
+  "segments": [
+    {
+      "name": "Functional manager",
+      "control_n": 369,
+      "control_rate": 0.34146341463414637,
+      "treatment_n": 402,
+      "treatment_rate": 0.3805970149253731,
+      "uplift": 0.039133600291226756
+    },
+    {
+      "name": "Operations lead",
+      "control_n": 428,
+      "control_rate": 0.3574766355140187,
+      "treatment_n": 400,
+      "treatment_rate": 0.3775,
+      "uplift": 0.0200233644859813
+    },
+    {
+      "name": "Solo founder",
+      "control_n": 403,
+      "control_rate": 0.3349875930521092,
+      "treatment_n": 398,
+      "treatment_rate": 0.4020100502512563,
+      "uplift": 0.06702245719914712
+    }
+  ],
+  "channels": [
+    {
+      "name": "Organic",
+      "control_n": 315,
+      "control_rate": 0.32063492063492066,
+      "treatment_n": 293,
+      "treatment_rate": 0.40273037542662116,
+      "uplift": 0.0820954547917005
+    },
+    {
+      "name": "Paid search",
+      "control_n": 318,
+      "control_rate": 0.3522012578616352,
+      "treatment_n": 285,
+      "treatment_rate": 0.36140350877192984,
+      "uplift": 0.00920225091029464
+    },
+    {
+      "name": "Partner",
+      "control_n": 304,
+      "control_rate": 0.3651315789473684,
+      "treatment_n": 341,
+      "treatment_rate": 0.4046920821114369,
+      "uplift": 0.039560503164068506
+    },
+    {
+      "name": "Referral",
+      "control_n": 263,
+      "control_rate": 0.34220532319391633,
+      "treatment_n": 281,
+      "treatment_rate": 0.3736654804270463,
+      "uplift": 0.03146015723312995
+    }
+  ],
+  "total_workspaces": 2400
+}
