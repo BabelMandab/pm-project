@@ -13,6 +13,11 @@ OUT = ROOT / "data" / "dashboard_metrics.json"
 
 
 def rate(successes, total):
+    """Return a conversion rate after validating the numerator and denominator."""
+    if total < 0:
+        raise ValueError("Total observations cannot be negative.")
+    if successes < 0 or successes > total:
+        raise ValueError("Successes must be between zero and total observations.")
     return successes / total if total else 0.0
 
 
@@ -25,6 +30,9 @@ def median(values):
 
 
 def test_proportions(x1, n1, x2, n2):
+    """Compare two independent proportions; each variant must have observations."""
+    if n1 <= 0 or n2 <= 0:
+        raise ValueError("Both experiment variants must contain at least one observation.")
     p1, p2 = rate(x1, n1), rate(x2, n2)
     pooled = rate(x1 + x2, n1 + n2)
     se = math.sqrt(pooled * (1 - pooled) * (1 / n1 + 1 / n2))
