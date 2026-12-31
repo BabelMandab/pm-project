@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101b2a"><title>Orbit | Activation Product Review</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">O</span><div><strong>orbit</strong><small>PRODUCT INTELLIGENCE</small></div></div>
+    <div class="nav-label">PRODUCT WORKSPACE</div>
+    <nav><a class="active" href="#overview"><span>◫</span> Overview</a><a href="#funnel"><span>⌁</span> Activation funnel</a><a href="#experiment"><span>◉</span> Experiment readout</a><a href="#segments"><span>⌗</span> Segments</a><a href="#impact"><span>↗</span> Impact model</a></nav>
+    <div class="sidebar-foot"><i></i><div><b>Portfolio simulation</b><small>All user data is synthetic</small></div></div>
+  </aside>
+  <main id="overview">
+    <header class="topbar"><div><div class="crumb">PRODUCT / GROWTH / ACTIVATION</div><h1>Activation overview</h1><p>From first signup to first collaborative outcome.</p></div><div class="review-tag"><span></span> Experiment simulation<small>Orbit Workspace · Q4 scenario</small></div></header>
+    <section class="question"><div><label>PRODUCT QUESTION</label><strong>Can guided setup help more new teams reach value in their first 7 days?</strong></div><div class="definition"><label>ACTIVATION DEFINITION</label><p>First project + teammate invited + shared action completed within 7 days.</p></div></section>
+    <div class="section-head"><div><label>PRODUCT OUTCOME</label><h2>Early activation performance</h2></div><small>Synthetic A/B cohort · 50 / 50 assignment</small></div>
+    <section class="kpis">
+      <article class="kpi"><div><span>Control activation</span><em>BASELINE</em></div><strong id="controlRate">—</strong><small id="controlCount">—</small></article>
+      <article class="kpi treatment"><div><span>Treatment activation</span><em>GUIDED SETUP</em></div><strong id="treatmentRate">—</strong><small id="treatmentCount">—</small></article>
+      <article class="kpi"><div><span>Absolute uplift</span><em>PP CHANGE</em></div><strong id="uplift">—</strong><small id="relativeUplift">—</small></article>
+      <article class="kpi"><div><span>Workspaces in sample</span><em>ASSIGNED</em></div><strong id="sampleSize">—</strong><small>Workspace-level allocation</small></article>
+    </section>
+    <section class="grid-two">
+      <article class="panel" id="funnel"><div class="panel-head"><div><label>CONVERSION</label><h3>Activation funnel</h3><p>Share of assigned workspaces reaching each step.</p></div><div class="legend"><i class="c"></i>Control <i class="t"></i>Treatment</div></div><div id="funnelRows" class="funnel"><p class="loading">Loading product metrics…</p></div><div class="footnote">Activation requires the complete collaborative outcome, not checklist completion.</div></article>
+      <article class="panel" id="experiment"><div class="panel-head"><div><label>EXPERIMENT READOUT</label><h3>Guided setup vs current flow</h3><p>Workspace-level, intention-to-treat comparison.</p></div><span id="significanceBadge" class="badge">—</span></div><div id="comparison" class="comparison"></div><div class="stats"><div><small>Two-sided p-value</small><b id="pValue">—</b></div><div><small>95% interval</small><b id="confidenceInterval">—</b></div><div><small>Median time to value</small><b id="ttv">—</b></div><div><small>Day-14 retention</small><b id="retention">—</b></div></div><div class="decision-note" id="interpretation">—</div></article>
+    </section>
+    <section class="grid-two" id="segments">
+      <article class="panel"><div class="panel-head"><div><label>WHO BENEFITS?</label><h3>Activation by workspace segment</h3><p>Exploratory cuts; not independently powered.</p></div></div><div id="segmentRows" class="breakdown"></div></article>
+      <article class="panel"><div class="panel-head"><div><label>ACQUISITION QUALITY</label><h3>Activation by source</h3><p>Use to investigate channel-specific onboarding friction.</p></div></div><div id="channelRows" class="breakdown"></div></article>
+    </section>
+    <section class="panel impact-panel" id="impact"><div class="panel-head"><div><label>PRODUCT IMPACT MODEL</label><h3>Translate activation lift into a scenario</h3><p>Editable assumptions — not a revenue forecast.</p></div><em class="scenario">SCENARIO TOOL</em></div><div class="calculator"><label>New workspaces per month<input id="monthlyVolume" type="number" min="0" max="1000000" value="3000"></label><label>Assumed value per incremental activated workspace (₹)<input id="valuePerActivation" type="number" min="0" max="10000000" value="1500"></label><div class="impact-result"><small>Estimated incremental activated workspaces / month</small><strong id="incrementalActivations">—</strong><small>Illustrative monthly value proxy</small><b id="valueProxy">—</b></div></div><p class="disclaimer">Uses simulated absolute uplift as an assumption. Value per workspace is an editable proxy, not observed revenue or customer lifetime value.</p></section>
+    <footer><span>ORBIT PRODUCT REVIEW</span><span>Portfolio case study · Synthetic data · <a href="../README.md">Read the PM case</a></span></footer>
+  </main>
+</div>
+<script src="app.js"></script>
+</body></html>
